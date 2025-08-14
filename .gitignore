@@ -1,0 +1,161 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Local env files - ALL ENVIRONMENT FILES
+.env
+.env.*
+.env*.local
+.env.development
+.env.staging
+.env.production
+.env.test
+.cursorrules
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Temporary files
+*.tmp
+*.temp
+.cache
+
+# Logs
+*.log
+logs
+*.log.*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Supabase edge function
+/supabase/functions/processVideo/
+
+# Load testing
+/loadtesting
+/loadtesting/load-test.yml
+/loadtesting/report.json
+/loadtesting/report.json.html
+load-test.yml
+
+# Next-video
+# /videos/*
+# /!videos/*.json
+# /!videos/*.js
+# /!videos/*.ts
+# /public/_next-video
+
+# Sentry Config File
+.env.sentry-build-plugin
+
+# SpecStory - AI assistant files (REMOVED)
+.specstory/
+.specstory/**
+*.specstory
+
+# Sensitive files
+**/*secret*
+**/*password*
+**/*key*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+config.json
+
+# Generated/large data files
+report.json
+openapi.json
+products_rows.csv
+
+# CSV files with potentially sensitive data
+*.csv
+
+# Database dumps
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.backup
+*.bak
+
+# API documentation
+swagger.json
+api-docs.json
+
+# Security and auth files
+.well-known/
+auth-config.json
+firebase-config.json
+node_modules
